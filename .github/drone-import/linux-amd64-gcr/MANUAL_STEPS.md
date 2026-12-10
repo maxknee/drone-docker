@@ -1,0 +1,293 @@
+# Manual steps
+
+## Coverage: `linux-amd64-gcr` (partial)
+
+| Step | Status | Transformer |
+|---|---|---|
+| `build-push` | known | `shell` |
+| `build-tag` | known | `shell` |
+| `publish` | known | `docker` |
+
+## drone-disable
+
+- [ ] `disable Drone after the last pipeline lands (21 pipelines)`
+
+## manual-task
+
+- [ ] `linux-amd64-acr: depends_on: linux-amd64-docker: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `linux-amd64-acr: pipeline-field: platform: os=linux, arch=amd64`
+- [ ] `linux-amd64-acr: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `linux-amd64-acr: plugin-setting: publish: auto_tag is not converted`
+- [ ] `linux-amd64-acr: plugin-setting: publish: auto_tag_suffix is not mapped`
+- [ ] `linux-amd64-acr: plugin-setting: publish: daemon_off is not mapped`
+- [ ] `linux-amd64-acr: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `linux-amd64-acr: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `linux-amd64-acr: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-amd64-acr: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-amd64-acr: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `linux-amd64-acr: trigger-unsupported: ref refs/pull/**: use branch filters instead`
+- [ ] `linux-amd64-docker: depends_on: testing: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `linux-amd64-docker: pipeline-field: platform: os=linux, arch=amd64`
+- [ ] `linux-amd64-docker: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `linux-amd64-docker: plugin-setting: publish: auto_tag is not converted`
+- [ ] `linux-amd64-docker: plugin-setting: publish: auto_tag_suffix is not mapped`
+- [ ] `linux-amd64-docker: plugin-setting: publish: daemon_off is not mapped`
+- [ ] `linux-amd64-docker: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `linux-amd64-docker: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `linux-amd64-docker: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-amd64-docker: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-amd64-docker: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-amd64-docker: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `linux-amd64-docker: trigger-unsupported: ref refs/pull/**: use branch filters instead`
+- [ ] `linux-amd64-ecr: depends_on: linux-amd64-docker: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `linux-amd64-ecr: pipeline-field: platform: os=linux, arch=amd64`
+- [ ] `linux-amd64-ecr: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `linux-amd64-ecr: plugin-setting: publish: auto_tag is not converted`
+- [ ] `linux-amd64-ecr: plugin-setting: publish: auto_tag_suffix is not mapped`
+- [ ] `linux-amd64-ecr: plugin-setting: publish: daemon_off is not mapped`
+- [ ] `linux-amd64-ecr: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `linux-amd64-ecr: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `linux-amd64-ecr: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-amd64-ecr: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-amd64-ecr: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `linux-amd64-ecr: trigger-unsupported: ref refs/pull/**: use branch filters instead`
+- [ ] `linux-amd64-gar: depends_on: linux-amd64-docker: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `linux-amd64-gar: pipeline-field: platform: os=linux, arch=amd64`
+- [ ] `linux-amd64-gar: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `linux-amd64-gar: plugin-setting: publish: auto_tag is not converted`
+- [ ] `linux-amd64-gar: plugin-setting: publish: auto_tag_suffix is not mapped`
+- [ ] `linux-amd64-gar: plugin-setting: publish: daemon_off is not mapped`
+- [ ] `linux-amd64-gar: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `linux-amd64-gar: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `linux-amd64-gar: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-amd64-gar: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-amd64-gar: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `linux-amd64-gar: trigger-unsupported: ref refs/pull/**: use branch filters instead`
+- [ ] `linux-amd64-gcr: depends_on: linux-amd64-docker: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `linux-amd64-gcr: pipeline-field: platform: os=linux, arch=amd64`
+- [ ] `linux-amd64-gcr: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `linux-amd64-gcr: plugin-setting: publish: auto_tag is not converted`
+- [ ] `linux-amd64-gcr: plugin-setting: publish: auto_tag_suffix is not mapped`
+- [ ] `linux-amd64-gcr: plugin-setting: publish: daemon_off is not mapped`
+- [ ] `linux-amd64-gcr: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `linux-amd64-gcr: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `linux-amd64-gcr: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-amd64-gcr: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-amd64-gcr: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `linux-amd64-gcr: trigger-unsupported: ref refs/pull/**: use branch filters instead`
+- [ ] `linux-amd64-heroku: depends_on: linux-amd64-docker: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `linux-amd64-heroku: pipeline-field: platform: os=linux, arch=amd64`
+- [ ] `linux-amd64-heroku: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `linux-amd64-heroku: plugin-setting: publish: auto_tag is not converted`
+- [ ] `linux-amd64-heroku: plugin-setting: publish: auto_tag_suffix is not mapped`
+- [ ] `linux-amd64-heroku: plugin-setting: publish: daemon_off is not mapped`
+- [ ] `linux-amd64-heroku: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `linux-amd64-heroku: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `linux-amd64-heroku: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-amd64-heroku: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-amd64-heroku: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `linux-amd64-heroku: trigger-unsupported: ref refs/pull/**: use branch filters instead`
+- [ ] `linux-arm64-acr: depends_on: linux-arm64-docker: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `linux-arm64-acr: pipeline-field: platform: os=linux, arch=arm64`
+- [ ] `linux-arm64-acr: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `linux-arm64-acr: plugin-setting: publish: auto_tag is not converted`
+- [ ] `linux-arm64-acr: plugin-setting: publish: auto_tag_suffix is not mapped`
+- [ ] `linux-arm64-acr: plugin-setting: publish: daemon_off is not mapped`
+- [ ] `linux-arm64-acr: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `linux-arm64-acr: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `linux-arm64-acr: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-arm64-acr: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-arm64-acr: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `linux-arm64-acr: trigger-unsupported: ref refs/pull/**: use branch filters instead`
+- [ ] `linux-arm64-docker: depends_on: testing: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `linux-arm64-docker: pipeline-field: platform: os=linux, arch=arm64`
+- [ ] `linux-arm64-docker: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `linux-arm64-docker: plugin-setting: publish: auto_tag is not converted`
+- [ ] `linux-arm64-docker: plugin-setting: publish: auto_tag_suffix is not mapped`
+- [ ] `linux-arm64-docker: plugin-setting: publish: daemon_off is not mapped`
+- [ ] `linux-arm64-docker: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `linux-arm64-docker: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `linux-arm64-docker: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-arm64-docker: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-arm64-docker: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-arm64-docker: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `linux-arm64-docker: trigger-unsupported: ref refs/pull/**: use branch filters instead`
+- [ ] `linux-arm64-ecr: depends_on: linux-arm64-docker: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `linux-arm64-ecr: pipeline-field: platform: os=linux, arch=arm64`
+- [ ] `linux-arm64-ecr: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `linux-arm64-ecr: plugin-setting: publish: auto_tag is not converted`
+- [ ] `linux-arm64-ecr: plugin-setting: publish: auto_tag_suffix is not mapped`
+- [ ] `linux-arm64-ecr: plugin-setting: publish: daemon_off is not mapped`
+- [ ] `linux-arm64-ecr: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `linux-arm64-ecr: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `linux-arm64-ecr: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-arm64-ecr: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-arm64-ecr: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `linux-arm64-ecr: trigger-unsupported: ref refs/pull/**: use branch filters instead`
+- [ ] `linux-arm64-gar: depends_on: linux-arm64-docker: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `linux-arm64-gar: pipeline-field: platform: os=linux, arch=arm64`
+- [ ] `linux-arm64-gar: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `linux-arm64-gar: plugin-setting: publish: auto_tag is not converted`
+- [ ] `linux-arm64-gar: plugin-setting: publish: auto_tag_suffix is not mapped`
+- [ ] `linux-arm64-gar: plugin-setting: publish: daemon_off is not mapped`
+- [ ] `linux-arm64-gar: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `linux-arm64-gar: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `linux-arm64-gar: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-arm64-gar: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-arm64-gar: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `linux-arm64-gar: trigger-unsupported: ref refs/pull/**: use branch filters instead`
+- [ ] `linux-arm64-gcr: depends_on: linux-arm64-docker: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `linux-arm64-gcr: pipeline-field: platform: os=linux, arch=arm64`
+- [ ] `linux-arm64-gcr: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `linux-arm64-gcr: plugin-setting: publish: auto_tag is not converted`
+- [ ] `linux-arm64-gcr: plugin-setting: publish: auto_tag_suffix is not mapped`
+- [ ] `linux-arm64-gcr: plugin-setting: publish: daemon_off is not mapped`
+- [ ] `linux-arm64-gcr: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `linux-arm64-gcr: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `linux-arm64-gcr: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-arm64-gcr: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-arm64-gcr: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `linux-arm64-gcr: trigger-unsupported: ref refs/pull/**: use branch filters instead`
+- [ ] `linux-arm64-heroku: depends_on: linux-arm64-docker: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `linux-arm64-heroku: pipeline-field: platform: os=linux, arch=arm64`
+- [ ] `linux-arm64-heroku: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `linux-arm64-heroku: plugin-setting: publish: auto_tag is not converted`
+- [ ] `linux-arm64-heroku: plugin-setting: publish: auto_tag_suffix is not mapped`
+- [ ] `linux-arm64-heroku: plugin-setting: publish: daemon_off is not mapped`
+- [ ] `linux-arm64-heroku: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `linux-arm64-heroku: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `linux-arm64-heroku: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-arm64-heroku: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `linux-arm64-heroku: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `linux-arm64-heroku: trigger-unsupported: ref refs/pull/**: use branch filters instead`
+- [ ] `notifications-acr: depends_on: linux-amd64-acr: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-acr: depends_on: linux-arm64-acr: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-acr: depends_on: windows-1809: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-acr: depends_on: windows-ltsc2022: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-acr: pipeline-field: platform: os=linux, arch=amd64`
+- [ ] `notifications-acr: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `notifications-acr: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `notifications-docker: depends_on: linux-amd64-docker: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-docker: depends_on: linux-arm64-docker: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-docker: depends_on: windows-1809: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-docker: depends_on: windows-ltsc2022: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-docker: pipeline-field: platform: os=linux, arch=amd64`
+- [ ] `notifications-docker: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `notifications-docker: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `notifications-ecr: depends_on: linux-amd64-ecr: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-ecr: depends_on: linux-arm64-ecr: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-ecr: depends_on: windows-1809: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-ecr: depends_on: windows-ltsc2022: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-ecr: pipeline-field: platform: os=linux, arch=amd64`
+- [ ] `notifications-ecr: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `notifications-ecr: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `notifications-gar: depends_on: linux-amd64-gar: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-gar: depends_on: linux-arm64-gar: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-gar: depends_on: windows-1809: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-gar: depends_on: windows-ltsc2022: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-gar: pipeline-field: platform: os=linux, arch=amd64`
+- [ ] `notifications-gar: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `notifications-gar: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `notifications-gcr: depends_on: linux-amd64-gcr: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-gcr: depends_on: linux-arm64-gcr: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-gcr: depends_on: windows-1809: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-gcr: depends_on: windows-ltsc2022: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-gcr: pipeline-field: platform: os=linux, arch=amd64`
+- [ ] `notifications-gcr: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `notifications-gcr: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `notifications-heroku: depends_on: linux-amd64-heroku: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-heroku: depends_on: linux-arm64-heroku: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `notifications-heroku: pipeline-field: platform: os=linux, arch=amd64`
+- [ ] `notifications-heroku: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `notifications-heroku: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `testing: pipeline-field: platform: os=linux, arch=amd64`
+- [ ] `testing: pipeline-field: volumes: gopath (temp)`
+- [ ] `testing: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `testing: step-field: test: volumes gopath:/go: step not emitted; volume mounts need a container job`
+- [ ] `testing: step-field: vet: volumes gopath:/go: step not emitted; volume mounts need a container job`
+- [ ] `testing: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `testing: trigger-unsupported: ref refs/pull/**: use branch filters instead`
+- [ ] `windows-1809: depends_on: testing: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `windows-1809: pipeline-field: platform: os=windows, arch=amd64`
+- [ ] `windows-1809: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `windows-1809: plugin-setting: build acr plugin: auto_tag is not converted`
+- [ ] `windows-1809: plugin-setting: build acr plugin: auto_tag_suffix is not mapped`
+- [ ] `windows-1809: plugin-setting: build acr plugin: purge is not mapped`
+- [ ] `windows-1809: plugin-setting: build docker plugin: auto_tag is not converted`
+- [ ] `windows-1809: plugin-setting: build docker plugin: auto_tag_suffix is not mapped`
+- [ ] `windows-1809: plugin-setting: build docker plugin: daemon_off is not mapped`
+- [ ] `windows-1809: plugin-setting: build docker plugin: purge is not mapped`
+- [ ] `windows-1809: plugin-setting: build ecr plugin: auto_tag is not converted`
+- [ ] `windows-1809: plugin-setting: build ecr plugin: auto_tag_suffix is not mapped`
+- [ ] `windows-1809: plugin-setting: build ecr plugin: purge is not mapped`
+- [ ] `windows-1809: plugin-setting: build gar plugin: auto_tag is not converted`
+- [ ] `windows-1809: plugin-setting: build gar plugin: auto_tag_suffix is not mapped`
+- [ ] `windows-1809: plugin-setting: build gar plugin: purge is not mapped`
+- [ ] `windows-1809: plugin-setting: build gcr plugin: auto_tag is not converted`
+- [ ] `windows-1809: plugin-setting: build gcr plugin: auto_tag_suffix is not mapped`
+- [ ] `windows-1809: plugin-setting: build gcr plugin: purge is not mapped`
+- [ ] `windows-1809: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `windows-1809: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `windows-1809: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `windows-1809: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `windows-1809: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `windows-1809: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `windows-1809: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `windows-1809: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `windows-1809: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `windows-1809: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `windows-1809: step-field: build acr plugin: pull never dropped`
+- [ ] `windows-1809: step-field: build ecr plugin: pull never dropped`
+- [ ] `windows-1809: step-field: build gar plugin: pull never dropped`
+- [ ] `windows-1809: step-field: build gcr plugin: pull never dropped`
+- [ ] `windows-1809: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `windows-1809: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `windows-1809: trigger-unsupported: ref refs/pull/**: use branch filters instead`
+- [ ] `windows-ltsc2022: depends_on: testing: cross-workflow dependency; use workflow_run or merge into one workflow`
+- [ ] `windows-ltsc2022: pipeline-field: platform: os=windows`
+- [ ] `windows-ltsc2022: pipeline-type: type "vm" is not docker; runner semantics differ`
+- [ ] `windows-ltsc2022: plugin-setting: build acr plugin: auto_tag is not converted`
+- [ ] `windows-ltsc2022: plugin-setting: build acr plugin: auto_tag_suffix is not mapped`
+- [ ] `windows-ltsc2022: plugin-setting: build acr plugin: purge is not mapped`
+- [ ] `windows-ltsc2022: plugin-setting: build docker plugin: auto_tag is not converted`
+- [ ] `windows-ltsc2022: plugin-setting: build docker plugin: auto_tag_suffix is not mapped`
+- [ ] `windows-ltsc2022: plugin-setting: build docker plugin: purge is not mapped`
+- [ ] `windows-ltsc2022: plugin-setting: build ecr plugin: auto_tag is not converted`
+- [ ] `windows-ltsc2022: plugin-setting: build ecr plugin: auto_tag_suffix is not mapped`
+- [ ] `windows-ltsc2022: plugin-setting: build ecr plugin: purge is not mapped`
+- [ ] `windows-ltsc2022: plugin-setting: build gar plugin: auto_tag is not converted`
+- [ ] `windows-ltsc2022: plugin-setting: build gar plugin: auto_tag_suffix is not mapped`
+- [ ] `windows-ltsc2022: plugin-setting: build gar plugin: purge is not mapped`
+- [ ] `windows-ltsc2022: plugin-setting: build gcr plugin: auto_tag is not converted`
+- [ ] `windows-ltsc2022: plugin-setting: build gcr plugin: auto_tag_suffix is not mapped`
+- [ ] `windows-ltsc2022: plugin-setting: build gcr plugin: purge is not mapped`
+- [ ] `windows-ltsc2022: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `windows-ltsc2022: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `windows-ltsc2022: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `windows-ltsc2022: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `windows-ltsc2022: secret: docker_password (no kind: secret document; org or repo secret)`
+- [ ] `windows-ltsc2022: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `windows-ltsc2022: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `windows-ltsc2022: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `windows-ltsc2022: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `windows-ltsc2022: secret: docker_username (no kind: secret document; org or repo secret)`
+- [ ] `windows-ltsc2022: toolchain: golang:1.24.11: install the toolchain on the self-hosted runner (setup action) or run in a container`
+- [ ] `windows-ltsc2022: trigger-unsupported: ref refs/heads/master: use branch filters instead`
+- [ ] `windows-ltsc2022: trigger-unsupported: ref refs/pull/**: use branch filters instead`
+
+## secret-imports
+
+- [ ] `linux-amd64-acr: imports docker_password, docker_username`
+- [ ] `linux-amd64-docker: imports docker_password, docker_username`
+- [ ] `linux-amd64-ecr: imports docker_password, docker_username`
+- [ ] `linux-amd64-gar: imports docker_password, docker_username`
+- [ ] `linux-amd64-gcr: imports docker_password, docker_username`
+- [ ] `linux-amd64-heroku: imports docker_password, docker_username`
+- [ ] `linux-arm64-acr: imports docker_password, docker_username`
+- [ ] `linux-arm64-docker: imports docker_password, docker_username`
+- [ ] `linux-arm64-ecr: imports docker_password, docker_username`
+- [ ] `linux-arm64-gar: imports docker_password, docker_username`
+- [ ] `linux-arm64-gcr: imports docker_password, docker_username`
+- [ ] `linux-arm64-heroku: imports docker_password, docker_username`
+- [ ] `windows-1809: imports docker_password, docker_username`
+- [ ] `windows-ltsc2022: imports docker_password, docker_username`
